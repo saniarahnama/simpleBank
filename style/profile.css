@@ -1,0 +1,70 @@
+.active {
+  display: block;
+}
+.hidden {
+  display: none;
+}
+.span {
+  color: red;
+}
+
+#passwordBox {
+  margin: 2px;
+}
+#passwordBox:active {
+  margin: 2px;
+}
+.container {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+button {
+  padding: 10px 15px;
+  margin-top: 20px;
+  background-color: #395296;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+button:hover{
+  background-color: #3a7bd5;
+}
+label {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+}
+.clickable {
+  cursor: pointer;
+}
+
+
+input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 1px;
+}
+input {
+  margin: 1px;
+}

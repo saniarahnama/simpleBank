@@ -1,0 +1,84 @@
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 141px;
+  padding: 1px;
+  background: linear-gradient(135deg, #3a7bd5, #3a6073);
+}
+
+/* Container */
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px 25px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Arial", sans-serif;
+}
+
+/* Title */
+.title h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+/* Detail section */
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels */
+.detail label {
+  font-weight: 500;
+  color: #34495e;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+.detail input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.detail input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.3);
+}
+
+/* Button */
+.detail button {
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+  margin-top: 10px;
+}
+
+.detail button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* Optional: Responsive */
+@media (max-width: 450px) {
+  .container {
+    padding: 20px;
+  }
+  .title h1 {
+    font-size: 1.6rem;
+  }
+}

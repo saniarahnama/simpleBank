@@ -1,0 +1,61 @@
+<link rel="stylesheet" href="../style/boxes.css" />
+
+<div class="container">
+  <section>
+    <button class="addBoxBtn">Add new box</button>
+
+    <div class="form__add__box" id="divAdd">
+      <form class="addNewcard">
+        <label>name:</label>
+        <input class="newboxinp" name="name" />
+        <button type="submit">Add</button>
+      </form>
+    </div>
+  </section>
+  <section><ul class="ul"></ul></section>
+</div>
+
+<template id="box-template">
+  <li class="box">
+    <div class="boxBody">
+      <h2>Box name:</h2>
+      <p class="name"></p>
+
+      <button class="editBtn">Edit name</button>
+      <p>Inventory: <span class="inventory"></span></p>
+      <button class="depositBtn">Deposit</button>
+      <button class="harvestBtn">Harvest</button>
+
+      <!-- EDIT -->
+      <div class="panel editPanel content-box">
+        <form class="editForm">
+          <label>New name:</label>
+          <input class="newName" />
+          <button>Save</button>
+        </form>
+      </div>
+
+      <!-- DEPOSIT -->
+      <div class="panel depositPanel content-box">
+        <form class="depositForm">
+          <p>total Inventory: <span class="totalInventory"></span></p>
+          <label>Amount:</label>
+          <input class="depositAmount" />
+          <span class="span"></span>
+          <button>go</button>
+        </form>
+      </div>
+
+      <!-- HARVEST -->
+      <div class="panel harvestPanel content-box">
+        <form class="harvestForm">
+          <p>total Inventory: <span class="totalInventory"></span></p>
+          <label>Amount:</label>
+          <input class="harvestAmount" />
+          <span class="span"></span>
+          <button>Harvest</button>
+        </form>
+      </div>
+    </div>
+  </li>
+</template>

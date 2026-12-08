@@ -1,0 +1,172 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+ul.ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 68px;
+}
+.box {
+  position: relative; 
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  flex: 1 1 250px;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.box .editBtn {
+  position: absolute;
+  top: 24px;
+  right: 10px;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+}
+
+
+.box h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.box p {
+  margin: 5px 0;
+}
+
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background-color: #1e3a8a;
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #3b82f6;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+  background-color: #2563eb;
+}
+
+
+.addBoxBtn {
+  position: fixed;
+  top: 7%;
+  left: 50%;
+  z-index: 1000;
+  padding: 12px 20px;
+  font-size: 1rem;
+}
+
+
+.form__add__box {
+  display: none;
+  margin-top: 54px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+.active {
+  display: block;
+}
+.form__add__box label {
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.form__add__box input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  outline: none;
+  width: 150px;
+}
+
+.form__add__box input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59,130,246,0.5);
+}
+
+.panel {
+  display: none;
+  margin-top: 10px;
+  background-color: #f9fafb;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.panel input {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100px;
+  margin-right: 10px;
+}
+
+.panel button {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  ul.ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .form__add__box input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .form__add__box button {
+    width: 100%;
+  }
+}
+
+
+.content-box {
+  display: none;  
+  margin-top: 10px;
+  background: #e3e3e3;
+  border-radius: 8px;
+}
+
+.content-box.active {
+  display: block; 
+}

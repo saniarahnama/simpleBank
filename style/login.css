@@ -1,0 +1,148 @@
+/* ======= Reset ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;   /* افقی وسط */
+  align-items: center;       /* عمودی وسط */
+  background: linear-gradient(135deg, #3a7bd5, #3a6073);
+}
+
+
+
+
+/* ======= Card ======= */
+#card {
+  width: 420px;
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+/* #card:hover {
+  transform: translateY(-4px);
+} */
+
+/* ======= Sign In - Sign Up buttons ======= */
+#signIn,
+#signUp {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 17px;
+  text-transform: capitalize;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease;
+  background: #f0f0f0;
+}
+
+#signIn:hover,
+#signUp:hover {
+  background: #e2e2e2;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.col-6 {
+  width: 100%;
+  padding-inline-start: 1%;
+  padding-inline-end: 1%;
+
+}
+
+#signUpform , #signInform{
+  display: flex;
+  flex-direction: column;
+}
+/* ======= Form Card ======= */
+/* .form__card {
+  margin-top: 10px;
+  padding: 10px 5px;
+  animation: fadeIn 0.4s ease;
+} */
+
+.hidden {
+  display: none;
+}
+
+/* ======= Inputs ======= */
+form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+form input {
+  padding: 10px;
+  border: 2px solid #dcdcdc;
+  border-radius: 10px;
+  outline: none;
+  margin-top: 4px;
+  transition: 0.25s ease;
+}
+
+form input:focus {
+  border-color: #3a7bd5;
+  box-shadow: 0 0 5px rgba(58, 123, 213, 0.4);
+}
+
+/* ======= Submit Button ======= */
+form button[type="submit"] {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #3a7bd5;
+  color: white;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+form button[type="submit"]:hover {
+  background: #2d6bbd;
+}
+
+/* ======= Validation message spans ======= */
+.span {
+  color: red;
+  font-size: 12px;
+  height: 12px;
+  margin-top: 2px;
+}
+
+/* ======= Animation ======= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======= Responsive ======= */
+@media (max-width: 480px) {
+  #card {
+    width: 95%;
+    padding: 25px 15px;
+  }
+}
+
